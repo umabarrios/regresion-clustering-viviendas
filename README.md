@@ -1,6 +1,6 @@
 # Análisis y modelado predictivo de precios de viviendas en Buenos Aires
 
-Proyecto grupal llevado a cabo en el marco de la materia Laboratorio de Datos de la Licenciatura en Ciencias de Datos.
+Proyecto grupal llevado a cabo en el marco de la materia Laboratorio de Datos de la Licenciatura en Ciencias de Datos (UBA).
 
 ## Descripción
 El proyecto se desarrolló a partir de un conjunto de datos de viviendas de CABA y GBA correspondientes al año 2020. El dataset fue obtenido de Properati Data (Kaggle) y adaptado con fines didácticos para la materia.
