@@ -7,7 +7,7 @@ El proyecto se desarrolló a partir de un conjunto de datos de viviendas de CABA
 Se realizó un análisis exploratorio de los datos, seguido de la construcción de modelos lineales para la predicción del precio de las viviendas y la segmentación de propiedades según sus características.
 
 ## Datos
-El conjunto de datos utilizado fue proporcionado por el equipo docentee de la materia y no se incluye en este repositorio.
+El conjunto de datos utilizado fue proporcionado por el equipo docente de la materia y no se incluye en este repositorio.
 
 ## Técnicas empleadas
 - Análisis exploratorio de datos (EDA)
